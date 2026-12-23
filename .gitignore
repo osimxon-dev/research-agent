@@ -1,0 +1,17 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+/.aws/
+/.agents/
+/.codex/
+
+# Python virtual environments and caches
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated research output
+/research_output.txt
